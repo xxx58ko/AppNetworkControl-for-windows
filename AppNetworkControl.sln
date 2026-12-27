@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28701.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppNetworkControl.Core", "Core\AppNetworkControl.Core.csproj", "{1A3A5638-B65D-40D1-9BD1-BFEECC0B4E53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppNet", "Desktop\AppNet.csproj", "{B0B46C9F-A226-4983-A369-26613475C872}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AppNetService", "Service\AppNetService.csproj", "{DC1996F7-F126-4FFD-AF76-FCD0697B7608}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1A3A5638-B65D-40D1-9BD1-BFEECC0B4E53}.Debug|x64.ActiveCfg = Debug|x64
+		{1A3A5638-B65D-40D1-9BD1-BFEECC0B4E53}.Debug|x64.Build.0 = Debug|x64
+		{1A3A5638-B65D-40D1-9BD1-BFEECC0B4E53}.Release|x64.ActiveCfg = Release|x64
+		{1A3A5638-B65D-40D1-9BD1-BFEECC0B4E53}.Release|x64.Build.0 = Release|x64
+		{B0B46C9F-A226-4983-A369-26613475C872}.Debug|x64.ActiveCfg = Debug|x64
+		{B0B46C9F-A226-4983-A369-26613475C872}.Debug|x64.Build.0 = Debug|x64
+		{B0B46C9F-A226-4983-A369-26613475C872}.Release|x64.ActiveCfg = Release|x64
+		{B0B46C9F-A226-4983-A369-26613475C872}.Release|x64.Build.0 = Release|x64
+		{DC1996F7-F126-4FFD-AF76-FCD0697B7608}.Debug|x64.ActiveCfg = Debug|x64
+		{DC1996F7-F126-4FFD-AF76-FCD0697B7608}.Debug|x64.Build.0 = Debug|x64
+		{DC1996F7-F126-4FFD-AF76-FCD0697B7608}.Release|x64.ActiveCfg = Release|x64
+		{DC1996F7-F126-4FFD-AF76-FCD0697B7608}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal
