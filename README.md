@@ -2,6 +2,8 @@
 
 用于 Windows 10 x64 的桌面应用出站联网管理器。可在一个应用条目下管理多个 EXE，以本机 Windows Defender 防火墙执行设置。当前交付版本为 0.1.6，目标电脑为 Windows 10 专业版 20H2，内部版本 19042.508。
 
+继续开发前可查看[项目文档索引](docs/README.md)。其中收录了原始需求、AI 协作实现记录、已验证范围及二次开发入口。需要离线查阅时可下载[项目文档归档](docs/AppNetworkControl-0.1.6-project-records.zip)。
+
 ## 安装与使用
 
 完整解压安装包，双击 `Install-AppNetworkControl.exe`。程序选择全新安装或覆盖更新，Windows Installer 显示安装位置、进度及结果。覆盖更新前先退出已打开的主窗口和托盘。覆盖更新保留配置，后台服务重启时流量统计会从零开始。
